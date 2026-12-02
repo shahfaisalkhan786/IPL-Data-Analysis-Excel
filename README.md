@@ -1,61 +1,76 @@
-# 🏏 IPL Data Analysis Dashboard (2008–2026) | Microsoft Excel
+# 🏏 IPL Performance Analysis Dashboard (2008–2026) | Excel
 
 ## 📌 Project Overview
 
-This project focuses on analyzing Indian Premier League (IPL) match data from 2008 to 2026 using Microsoft Excel. The goal is to explore match trends, team performances, toss decisions, and winning patterns through data analysis and an interactive dashboard.
+The **IPL Performance Analysis Dashboard** is an Excel-based data analysis project that explores Indian Premier League (IPL) match data from 2008 to 2026.
 
-The project uses Excel features such as Pivot Tables, charts, formulas, and data visualization techniques to transform raw match data into meaningful insights.
+The project aims to analyze team performances, player achievements, match results, toss decisions, and season-wise trends using Microsoft Excel.
+
+An interactive dashboard was developed using Pivot Tables, Excel formulas, and charts to transform raw match data into meaningful insights and support data-driven analysis.
 
 ## 🎯 Project Objectives
 
-- Analyze IPL match data across multiple seasons.
-- Identify team-wise match-winning trends.
-- Compare batting-first and chasing victories.
-- Analyze toss-winning team performance.
-- Explore season-wise match distribution.
-- Identify top-performing players based on Player of the Match awards.
-- Build an interactive Excel dashboard for data-driven insights.
+- Analyze IPL match data across 19 seasons.
+- Identify the top-performing teams based on match wins.
+- Analyze batting-first vs chasing victories.
+- Examine the relationship between toss wins and match wins.
+- Identify players with the highest Player of the Match awards.
+- Analyze team-wise losses.
+- Understand toss decision patterns (Bat vs Field).
+- Compare match distribution across different IPL seasons.
 
 ## 🛠️ Tools & Technologies
 
-- **Microsoft Excel**
+- Microsoft Excel
 - Pivot Tables
 - Excel Formulas
 - Data Cleaning
 - Data Analysis
 - Data Visualization
+- Interactive Dashboard Design
 
 ## 📊 Dashboard KPIs
 
-The dashboard includes the following Key Performance Indicators:
-
-| KPI | Description |
-|---|---|
-| Total Matches | Total number of IPL matches analyzed |
-| Total Seasons | Number of IPL seasons covered |
-| Total Teams | Number of teams included in the analysis |
-| Total Toss Wins | Total matches in which the toss-winning team also won the match |
+| KPI | Value | Description |
+|---|---:|---|
+| Total Seasons | 19 | Number of IPL seasons analyzed |
+| Total Teams | 17 | Number of teams included |
+| No Result Matches | 25 | Matches without a result |
+| Toss & Match Wins | 628 | Matches where the toss winner also won the match |
+| Total Matches | 1,243 | Total matches analyzed |
 
 ## 📈 Dashboard Visualizations
 
 The dashboard includes the following visualizations:
 
-1. **Batting First vs Chasing Wins** – Compares matches won by batting first and chasing.
-2. **Matches by Toss-Winning Team** – Analyzes toss wins across different teams.
-3. **IPL Matches Played by Season** – Shows the distribution of matches across seasons.
-4. **Team vs Season Heatmap** – Compares team participation across IPL seasons.
-5. **Top 10 Players of the Match** – Highlights players receiving the most Player of the Match awards.
-6. **Winning Margin Analysis** – Analyzes victories by runs and wickets.
-7. **Team-wise Winning Analysis** – Compares match-winning performances across teams.
+**1. Top 10 Teams by Match Wins**
+- Compares the top 10 teams based on their total match victories.
+
+**2. Season-wise IPL Matches**
+- Displays the number of matches played in each IPL season from 2008 to 2026.
+
+**3. Wins: Batting First vs Chasing**
+- Compares victories achieved by batting first and chasing.
+- Batting First: 558 wins.
+- Chasing: 660 wins.
+
+**4. Top Players by Player of the Match Awards**
+- Highlights the top 10 players based on their Player of the Match awards.
+
+**5. Top 10 Teams by Loss Wins**
+- Compares the teams displayed in the dashboard based on their recorded losses.
+
+**6. Toss Decision: Bat vs Field**
+- Analyzes the toss-winning captains' decisions to bat or field.
 
 ## 🔍 Key Insights
 
-- Chasing teams won more matches than teams batting first in the analyzed dataset.
-- The dashboard helps identify teams with strong match-winning performances.
-- Toss outcomes can be compared with actual match results.
-- Season-wise analysis highlights changes in match distribution over time.
-- Player of the Match analysis identifies consistently impactful players.
-
+- **Chasing Advantage:** Teams batting second won 660 matches, compared to 558 victories while batting first.
+- **Team Performance:** Mumbai Indians lead the displayed top 10 teams with 155 match wins.
+- **Player Performance:** AB de Villiers leads the Player of the Match analysis with 25 awards.
+- **Toss Decisions:** 66% of toss-winning captains chose to field, while 34% chose to bat.
+- **Toss Impact:** In 628 matches, the team winning the toss also won the match.
+- **Match Results:** Out of 1,243 matches, 25 ended without a result.
 
 
 ## 📁 Project Structure
@@ -67,18 +82,20 @@ IPL-Data-Analysis-Excel/
 ├── Dashboard_Screenshot.png
 ├── Dataset/
 │   └── IPL_Matches_Data.xlsx
+│
 └── README.md
 ```
 
-## 🚀 Skills Demonstrated
+## 💡 Skills Demonstrated
 
 - Data Cleaning and Preparation
 - Exploratory Data Analysis (EDA)
 - Pivot Table Analysis
-- Excel Formulas
+- Excel Functions and Formulas
 - KPI Development
-- Dashboard Design
 - Data Visualization
+- Dashboard Development
+- Analytical Thinking
 - Business Insight Generation
 
 ## 👨‍💻 Author
@@ -91,4 +108,4 @@ Aspiring Data Analyst
 
 ---
 
-⭐ If you find this project useful, consider giving this repository a star!
+⭐ If you find this project interesting, don't forget to give this repository a star!
