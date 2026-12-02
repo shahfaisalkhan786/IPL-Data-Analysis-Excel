@@ -56,11 +56,7 @@ The dashboard includes the following visualizations:
 - Season-wise analysis highlights changes in match distribution over time.
 - Player of the Match analysis identifies consistently impactful players.
 
-## 📷 Dashboard Preview
 
-<!-- Add your dashboard screenshot below -->
-
-![IPL Excel Dashboard](Dashboard_Screenshot.png)
 
 ## 📁 Project Structure
 
